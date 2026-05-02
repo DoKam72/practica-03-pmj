@@ -9,11 +9,11 @@ import { MensajeModule } from './mensaje.module';
   imports: [
     TypeOrmModule.forRoot({
       type: 'mysql',
-      host: 'mysql-377eca00-practica3pmj.c.aivencloud.com',
-      port: 26261,
-      username: 'avnadmin',
-      password: 'AVNS_DsKnQAn0m70RHKgNt8K',
-      database: 'defaultdb',
+      host: 'localhost',
+      port: 3000,
+      username: 'root',
+      password: '',
+      database: 'fifa',
       autoLoadEntities: true,
       entities: [],
       synchronize: true,
