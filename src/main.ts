@@ -19,7 +19,7 @@ async function bootstrap() {
     .setVersion('1.0')
     .addBearerAuth()
     .addServer('http://localhost:3000', 'Servidor local')
-    .addServer('https://saes-pmj.onrender.com', 'Servidor en Render')
+    .addServer('https://practica-03-pmj.onrender.com', 'Servidor en Render')
     .build();
   const documentFactory = () => SwaggerModule.createDocument(app, config);
   SwaggerModule.setup('api', app, documentFactory);
