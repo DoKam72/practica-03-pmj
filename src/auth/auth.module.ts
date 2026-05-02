@@ -10,7 +10,7 @@ import { JwtModule } from '@nestjs/jwt/dist/jwt.module';
     JwtModule.register({
       global: true,
       secret: 'mi frase secreta para generar el token',
-      signOptions: { expiresIn: '60s' },
+      signOptions: { expiresIn: '400s' },
     }),
   
   TypeOrmModule.forFeature([User])],

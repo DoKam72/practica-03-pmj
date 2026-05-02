@@ -3,6 +3,7 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { AuthModule } from './auth/auth.module';
 import { TypeOrmModule } from '@nestjs/typeorm';
+import { MensajeModule } from './mensaje.module';
 
 @Module({
   imports: [
@@ -13,11 +14,13 @@ import { TypeOrmModule } from '@nestjs/typeorm';
       username: 'root',
       password: '',
       database: 'fifa',
-      autoLoadEntities:true,
+      autoLoadEntities: true,
       entities: [],
       synchronize: true,
     }),
-    AuthModule],
+    AuthModule,
+    MensajeModule,
+  ],
   controllers: [AppController],
   providers: [AppService],
 })
